@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Věta ze tří ráno</title>
+<meta name="claude:search" content="Čtecí stránka s krátkou českou sci-fi povídkou Věta ze tří ráno. Čtenář tu jen čte povídku o bitcoináři, prolomených šifrách a mámě s vkladní knížkou. Nahoře tmavomodrá obálka s telefonem, na kterém je ve tři ráno rozhovor se začerněnými zprávami, pod ní text v klidné sazbě jako v knížce povídek.">
+<meta name="description" content="Krátká sci-fi povídka na čtyři minuty čtení.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Věta ze tří ráno">
+<meta property="og:description" content="Krátká sci-fi povídka na čtyři minuty čtení.">
+<meta property="og:url" content="https://marekmalinkaslustik.github.io/veta-ze-tri-rano/">
+<meta property="og:image" content="https://marekmalinkaslustik.github.io/veta-ze-tri-rano/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Telefon ve tři ráno a název povídky Věta ze tří ráno">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="thumb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,800;1,7..72,400&amp;display=swap">
+<style>
+/* VOICE: tichá a literární, nic neruší čtení
+   IDEA: obálka útlé knížky povídek, pod ní čistá sazba jedné povídky
+   PICTURE: telefon ve tmě, na displeji rozhovor ve 3:00, jeho zprávy začerněné, odpovědi stroje světlé
+   COLOUR and TYPE: noční modrá, bílá, poštovní žlutá jako jediný akcent; Literata ve všem
+   LAYOUT: obálka přes celou šířku, pod ní jeden sloupec textu do 36 rem */
+:root{color-scheme:light dark;--night:#121a2e;--bg:light-dark(#ffffff,#0e1422);--ink:light-dark(#1b1f2a,#e4e8f2);--soft:light-dark(#5b6275,#98a1b6);--accent:#f2c230}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.72 "Literata",Georgia,"Times New Roman",serif;overflow-x:clip}
+.cover{background:var(--night);color:#eef2ff;padding:clamp(36px,6vw,80px) max(5vw,16px) clamp(40px,6vw,72px);text-align:center}
+.cover svg{display:block;width:min(230px,58vw);height:auto;margin:0 auto clamp(22px,4vw,36px)}
+h1{font-weight:800;font-size:clamp(36px,6vw,52px);line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.meta{margin:14px 0 0;font-size:16px;line-height:1.5;color:#aeb8d6}
+.meta span{color:var(--accent);padding:0 .35em}
+main{max-width:36rem;margin:0 auto;padding:clamp(36px,6vw,72px) max(5vw,20px) 8px}
+main p{margin:0 0 1.05em;text-wrap:pretty;hyphens:manual}
+main p:first-child{font-size:20px;line-height:1.6}
+.end{display:block;width:44px;height:4px;background:var(--accent);border:0;border-radius:2px;margin:2.6em auto 0}
+footer{max-width:36rem;margin:0 auto;padding:28px max(5vw,20px) 56px;color:var(--soft);font-size:14px;line-height:1.55;text-align:center}
+footer p{margin:0}
+footer .author{font-size:18px;font-weight:600;color:var(--ink);margin:0 0 6px}
+@media (prefers-reduced-motion:no-preference){.glow{animation:glow 5s ease-in-out infinite alternate}}
+@keyframes glow{from{opacity:.5}to{opacity:.95}}
+</style>
+</head>
+<body>
+<header class="cover">
+<svg viewBox="0 0 240 300" role="img" aria-label="Telefon v noci, na displeji rozhovor ve tři ráno a začerněné zprávy">
+<defs>
+<radialGradient id="g" cx="50%" cy="46%" r="54%"><stop offset="0" stop-color="#7f9dff" stop-opacity=".55"/><stop offset="1" stop-color="#7f9dff" stop-opacity="0"/></radialGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#c8d4ff"/></linearGradient>
+</defs>
+<ellipse class="glow" cx="120" cy="146" rx="118" ry="132" fill="url(#g)"/>
+<ellipse cx="120" cy="282" rx="66" ry="8" fill="#000" opacity=".35"/>
+<rect x="62" y="30" width="116" height="236" rx="18" fill="#0a0f1d" stroke="#2c3757" stroke-width="2"/>
+<rect x="70" y="44" width="100" height="208" rx="10" fill="url(#s)"/>
+<rect x="104" y="35" width="32" height="4" rx="2" fill="#2c3757"/>
+<text x="120" y="76" text-anchor="middle" font-family="Literata, Georgia, serif" font-size="22" font-weight="800" fill="#121a2e">3:00</text>
+<rect x="78" y="88" width="58" height="22" rx="8" fill="#ffffff"/>
+<rect x="84" y="95" width="40" height="3" rx="1.5" fill="#9aa5c4"/>
+<rect x="84" y="102" width="28" height="3" rx="1.5" fill="#9aa5c4"/>
+<rect x="104" y="118" width="58" height="16" rx="8" fill="#121a2e"/>
+<rect x="78" y="142" width="48" height="16" rx="8" fill="#ffffff"/>
+<rect x="84" y="148.5" width="34" height="3" rx="1.5" fill="#9aa5c4"/>
+<rect x="90" y="166" width="72" height="42" rx="10" fill="#121a2e"/>
+<rect x="76" y="222" width="88" height="20" rx="10" fill="#ffffff"/>
+<rect x="84" y="230.5" width="30" height="3" rx="1.5" fill="#c9d0e2"/>
+<circle cx="154" cy="232" r="7" fill="#f2c230"/>
+</svg>
+<h1>Věta ze tří ráno</h1>
+<p class="meta">Krátká sci-fi povídka<span>·</span>čtení na čtyři minuty</p>
+</header>
+<main>
+<p>Bitcoin mi vydělal na byt v Libni a na hádku s každým, kdo měl spořicí účet.</p>
+<p>Máma měla vkladní knížku, jednu z posledních na poště v Kobylisích. Paní za přepážkou jí do ní každýho čtrnáctýho zapsala tisícovku a zeptala se, jak jí slouží kyčle. Ten úrok by nezaplatil ani jízdenku na tramvaj. Máma tvrdila, že tam nechodí kvůli úroku.</p>
+<p>Deset let jsem jí vykládal, že vkladní knížka patří do muzea. Banka ti může zmrazit účet, stát ti může sebrat úspory, ale moje bitcoiny mi nevezme nikdo. Klíč k nim mám jenom já, dvacet čtyři slov na papírku v šuplíku. A celý to nikdo nevypne.</p>
+<p>Přikyvovala a dál nosila na poštu tu svoji tisícovku.</p>
+<p>Měl jsem recht. Do listopadu.</p>
+<p>V listopadu začaly ty řeči. Nějaká umělá inteligence prý našla ve starý matematice zkratku, o který nikdo nevěděl. Nerozuměl jsem tomu a nerozumím dodnes. Chlapi na fórech se tomu smáli. Kravina, teoreticky možná za tisíc let, na stroji velkým jak panelák. Napsal jsem pod jeden takovej článek něco chytrýho a šel si udělat kafe.</p>
+<p>Druhýho prosince vydal stát prohlášení, že není důvod k panice.</p>
+<p>Státu jsem nevěřil nikdy. Tak jsem začal panikařit.</p>
+<p>Nešlo jen o bitcoin. Tou zkratkou se prý dalo otevřít všechno, co kdy kdo zašifroval a poslal po internetu. A po internetu šlo všechno. Já měl v AI asistentovi zálohovanej celej život, jako každej. Fotky, hesla, co mě bolí, komu co dlužím. V noci jsem mu psal věci, co jsem neřekl živý duši. Člověku to neřekneš. Stroji jo. Stroj není člověk a ty to potřebuješ někam dát.</p>
+<p>Tehdy jsem ale řešil mince.</p>
+<p>Burza vypadala jak márnice. Za jedno odpoledne jsem byl o půlku chudší. Byt mi zůstal, ten byl dávno zaplacenej. Všechno ostatní jsem měl v bitcoinech. Nejhorší na tom bylo, co se dělo na fórech. Všichni se najednou dohadovali, jestli ohrožený mince zmrazit, než je někdo stačí rozebrat. Patnáct let jsem na pivě vykládal, že krása bitcoinu je, že nikdo nikomu nemůže sáhnout na peníze. A teď jsem seděl nad telefonem a modlil se, ať to proboha zmrazej.</p>
+<p>Jenže na to bitcoin stavěnej nebyl. Nemá vypínač.</p>
+<p>Pak se pohnuly Satoshiho mince. Šestnáct let ležely ladem, přes milion bitcoinů po stvořiteli, kterýho nikdo nikdy neviděl. Na fórech se na hodinu zvedla vlna, že se vrátil a přišel to zařídit. Nevrátil se nikdo. Jen někdo poprvé otevřel zámek, na kterej nikdy neměl klíč.</p>
+<p>Banky mezitím udělaly jedinou věc, kterou bitcoin neumí. Vypnuly se. Zhasly servery a na dveře daly papír. Přešlo se na tužku a hotovost. Na pobočce ti proti občance vydali pár tisíc na tejden a chtěli ti u toho vidět do obličeje, protože ničemu jinýmu se nedalo věřit. Celá země se na pár tejdnů proměnila v mámin svět.</p>
+<p>Lidi, co měli peníze v bance, o ně nepřijdou. Banka zhasla včas a drží záznamy, kdo co měl. Až to přepočítá, pošle jim je nazpátek. Potrvá to měsíce, ale vrátěj se.</p>
+<p>Mně se nevrátí nic. Papírek s klíčem ležel v šuplíku a nikdy neviděl internet. V panice jsem ty mince zkusil přesunout jinam, a tím jsem svůj zámek vytáhl na světlo. Než převod prošel, někdo si k němu klíč spočítal a byl rychlejší. Mince odešly a papírek dál ležel v šuplíku.</p>
+<p>Zvláštní bylo, že mě pořád mrzely hlavně peníze. O zbytek jsem strach neměl. Firma, co stála za tím asistentem, rozeslala všem mail, že data už chrání nová šifra. Státu jsem nevěřil nikdy. Firmě jo.</p>
+<p>A pak mi přišel druhej mail.</p>
+<p>Nebyl od nigerijskýho prince. Byl krátkej a slušnej. Citoval mi jednu větu. Větu, kterou jsem před dvěma rokama ve tři ráno napsal asistentovi a neřekl ji nikdy nikomu. Četl jsem na displeji vlastní slova a došlo mi, že je odteď může číst kdokoli.</p>
+<p>Pod tou větou stála částka. Byla směšná. Tisícovka. V hotovosti. Kam ji přinést. A komu to jinak pošlou.</p>
+<p>Nikdo mi do ničeho nelezl. To bylo to nejhorší. Nemuseli. Ty rozhovory si někdo nahrával, jak šly po internetu, a roky je schovával. Tehdy to nikdo neřešil, protože to bylo přece zašifrovaný. Neškodný. Čekaly. Nová šifra chránila jenom to, co teprv přijde. Ta stará jenom odložila den, kdy si je někdo přečte.</p>
+<p>Tisícovku jsem neměl. Bitcoiny pryč a v bance jsem z principu nic nedržel. Kámoši z fór na tom byli stejně a kdo měl hotovost, držel ji pro sebe. Zbejvala máma. Té nosila pošťačka důchod vždycky čtrnáctýho.</p>
+<p>Čtrnáctýho ledna jsem jel k mámě tramvají načerno, protože aplikace na jízdenku nefungovala. Celou cestu jsem skládal věty, jak si o tu tisícovku říct a neříct proč.</p>
+<p>U mámy nikdo neotvíral. Důchod už měla. Věděl jsem, kam s ním šla.</p>
+<p>Pošta v Kobylisích měla frontu až na ulici. Nepostavil jsem se do ní. Neměl jsem co vybírat, přišel jsem si říct o cizí peníze. Zůstal jsem u dveří a koukal. Lidi si vybírali hotovost a telefony drželi displejem k tělu. Někdo přepočítal bankovky a hned mizel. Každej z nich měl v tom telefonu nějakou svoji větu ze tří ráno. A každej platil za svoje.</p>
+<p>Máma byla skoro u přepážky. Jako jediná se dívala před sebe.</p>
+<p>Nedošel jsem k ní. O tu tisícovku jsem si neřekl. Koupil bych si za ni leda ticho jednoho vyděrače, a i to jen do příštího mailu.</p>
+<p>Ve dveřích jsem se ještě otočil. Máma nevybírala. Vkládala. Podala tu svoji knížku, paní jí do ní zapsala tisícovku a zeptala se, jak jí slouží kyčle.</p>
+<hr class="end">
+</main>
+<footer>
+<p class="author">Marek Malinka</p>
+<p>Povídka vznikla ve spolupráci s umělou inteligencí Claude. Prosinec 2026.</p>
+</footer>
+</body>
+</html>
